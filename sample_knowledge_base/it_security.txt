@@ -1,0 +1,10 @@
+IT Security Policy — Sample Training Document
+
+Passwords
+Passwords must be at least 12 characters long and should not be reused across company systems. Multi-factor authentication must be enabled wherever supported.
+
+Phishing
+Employees should not open unexpected attachments or enter credentials through links in suspicious messages. Report suspected phishing to the IT Help Desk.
+
+Device Security
+Company laptops must use screen lock protection. Lost or stolen devices must be reported to the IT Help Desk as soon as possible.
